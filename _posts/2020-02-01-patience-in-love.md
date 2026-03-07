@@ -4,8 +4,6 @@ date: 2020-02-01
 tags: [relationships, love, maturity, patience]
 ---
 
-# Patience in Love
-
 Is Patience important in Love?
 
 Have you met someone in your life that made you feel like you want to spend the rest of your life with them? Everyone finds someone like that at some point of their life. Its that perfect romantic period of the relationship. Where everything is great and magical. Its a time that, we feel, would last forever!

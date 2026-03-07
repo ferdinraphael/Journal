@@ -1,3 +1,4 @@
 title: Thinking Journal
 description: Public thinking journal covering various topics and reflections.
 theme: minima
+baseurl: "/Journal"

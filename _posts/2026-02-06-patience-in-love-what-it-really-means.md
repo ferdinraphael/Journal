@@ -5,8 +5,6 @@ tags: [love, relationships, maturity, patience, human-dignity]
 series: "Patience in Love"
 ---
 
-# Patience In Love — What It Really Means
-
 In 1 Corinthians 13:4, St Paul says "*Love is patient*". 
 But in reality, isn't it often the ones we love the most who test our patience the most?
 

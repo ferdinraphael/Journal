@@ -4,8 +4,6 @@ date: 2025-06-25
 tags: [ethics, philosophy, psychology, morality, christian]
 ---
 
-# Selflessness - Is it a Myth? 
-
 What is true selflessness?
 We often hear that giving to the poor, donating to charity or serving others are selfless acts. But are they really?
 

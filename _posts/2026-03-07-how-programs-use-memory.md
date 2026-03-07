@@ -13,8 +13,6 @@ categories:
 series: "Understanding Memory"
 ---
 
-# How programs use memory
-
 At runtime, every program requires two fundamental resources: **compute power and memory**. Compute power is primarily provided by the CPU (and sometimes GPUs or other accelerators), while memory is typically provided by RAM.
 
 While both are essential, memory plays a particularly important role because it determines how programs store data, manage state, and access information efficiently during execution. 
