@@ -2,3 +2,7 @@ title: Thinking Journal
 description: Public thinking journal covering various topics and reflections.
 theme: minima
 baseurl: "/Journal"
+
+head: |
+  <script data-goatcounter="https://ferdin-journal.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
