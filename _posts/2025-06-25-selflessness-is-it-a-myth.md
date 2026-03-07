@@ -68,3 +68,5 @@ And it is in that act that we can truly say (like in *Galatians 2:20*):
 If these are the works of God (and not our own), then **there is nothing left for us to claim**.
 
 And that perhaps makes an act truly selfless.
+
+![views](https://hits.sh/ferdinraphael.github.io/Journal/2025/06/25/selflessness-is-it-a-myth.svg?style=flat-square&label=views)

@@ -29,3 +29,5 @@ The second circle encompasses the parents and immediate siblings of both you and
 Moving outward, the third circle includes those who share common grandparents from both sides, connecting familial threads even further. Beyond this lies the realm of distant cousins and other relatives, forming the outermost circle of your relationship dynamics.
 
 Understanding and respecting the boundaries within these relationship circles are vital for navigating the complex terrain of family dynamics. As life unfolds, these circles evolve, and the ability to adapt and appreciate each circle's boundaries becomes key to fostering healthy and harmonious relationships. 
+
+![views](https://hits.sh/ferdinraphael.github.io/Journal/2023/12/31/navigating-relationship-boundaries.svg?style=flat-square&label=views)

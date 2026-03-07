@@ -25,3 +25,5 @@ So now we know that maintaining the romance in a relationship is very tough. It'
 Compromises just puts you on edge. You can't live your life based on compromises. Because you will soon reach a breaking point. But if we can be patient and communicate effectively with our partners, then we should be able to work out a balance between life and romance. And then we can truly have lasting romance! 
 
 So the key to eternal romance is a little patience and good communication! 
+
+![views](https://hits.sh/ferdinraphael.github.io/Journal/2020/02/01/patience-in-love.svg?style=flat-square&label=views)

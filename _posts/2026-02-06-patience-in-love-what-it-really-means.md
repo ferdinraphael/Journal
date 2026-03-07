@@ -38,3 +38,5 @@ It provides a safe space for your loved ones to heal, learn and grow without fea
 
 Yes, patient love is difficult.
 But it's fruits — deeper connection, growth, and peace — make it worth pursuing.
+
+![views](https://hits.sh/ferdinraphael.github.io/Journal/2026/02/06/patience-in-love-what-it-really-means.svg?style=flat-square&label=views)
