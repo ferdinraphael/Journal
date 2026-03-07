@@ -296,3 +296,5 @@ Programming languages do not redefine how memory works.
 Instead, they provide abstractions on top of a memory model that ultimately exists at the level of the operating system and hardware.
 
 Understanding how programs organize memory helps explain many behaviors seen in programming languages.
+
+![views](https://hits.sh/ferdinraphael.github.io/Journal/development/2026/03/07/how-programs-use-memory.svg?style=flat-square&label=views)
